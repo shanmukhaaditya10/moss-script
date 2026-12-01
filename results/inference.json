@@ -1,0 +1,610 @@
+{
+  "index": {
+    "pages": 8,
+    "docs": 106,
+    "build_seconds": 8.8,
+    "status": "Ready",
+    "doc_count": 106
+  },
+  "models": {
+    "status": 200,
+    "count": 19,
+    "fields_per_model": [
+      "created",
+      "id",
+      "object",
+      "owned_by"
+    ],
+    "ids": [
+      "moss/fastlane-1",
+      "openai/gpt-6-luna",
+      "openai/gpt-6.1-terra",
+      "openai/gpt-6.1-sol",
+      "openai/gpt-6-astra",
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-sonnet-5.5",
+      "anthropic/claude-opus-5.5",
+      "anthropic/claude-fable-5.1",
+      "google/gemini-3.8-flash",
+      "google/gemini-3.5-flash-lite",
+      "google/gemini-4-argon",
+      "z-ai/glm-5.3",
+      "moonshotai/kimi-k3",
+      "deepseek/deepseek-v4.1-flash",
+      "qwen/qwen3.8-flash",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "z-ai/glm-5.3-flash",
+      "minimax/minimax-m3.1-flash"
+    ]
+  },
+  "grounded": {
+    "score_out_of": 6,
+    "plain": 1,
+    "grounded": 2,
+    "rows": [
+      {
+        "question": "We arrive on December 10. Can we ride the shuttle up Zion Canyon?",
+        "plain": {
+          "status": 200,
+          "ms": 753,
+          "answer": "The provided park information does not specify the shuttle operating schedule for December 10, so I do not know if the shuttle will be running on that date.",
+          "input_tokens": 174,
+          "output_tokens": 33,
+          "cached_tokens": 0,
+          "retrieve_ms": "0.0",
+          "error": null,
+          "correct": false
+        },
+        "grounded": {
+          "status": 200,
+          "ms": 1382,
+          "answer": "No, you cannot ride the shuttle up Zion Canyon on December 10. Shuttle service is suspended from November 29 to December 25, so the Zion Canyon Scenic Drive would not be accessible by shuttle on that date.",
+          "input_tokens": 1099,
+          "output_tokens": 49,
+          "cached_tokens": 800,
+          "retrieve_ms": "11.2",
+          "error": null,
+          "correct": false
+        }
+      },
+      {
+        "question": "We are two adults from India in one car. What do we pay to get in?",
+        "plain": {
+          "status": 200,
+          "ms": 701,
+          "answer": "As an AI, I don't have access to the specific park information required to calculate the exact fee for your entry. Please check the official Zion National Park website for the current admission rates for private vehicles.",
+          "input_tokens": 175,
+          "output_tokens": 42,
+          "cached_tokens": 0,
+          "retrieve_ms": "0.0",
+          "error": null,
+          "correct": false
+        },
+        "grounded": {
+          "status": 200,
+          "ms": 652,
+          "answer": "As two adults in a private vehicle, you would pay the standard per-person entrance fee of $20 each, totaling $40. This fee is valid for 1-7 days.",
+          "input_tokens": 1045,
+          "output_tokens": 40,
+          "cached_tokens": 800,
+          "retrieve_ms": "12.5",
+          "error": null,
+          "correct": false
+        }
+      },
+      {
+        "question": "Can I take my dog on the trails?",
+        "plain": {
+          "status": 200,
+          "ms": 598,
+          "answer": "I don't have specific information about Zion National Park's pet policies in the provided data. Therefore, I cannot answer whether you can take your dog on the trails.",
+          "input_tokens": 166,
+          "output_tokens": 34,
+          "cached_tokens": 0,
+          "retrieve_ms": "0.0",
+          "error": null,
+          "correct": false
+        },
+        "grounded": {
+          "status": 200,
+          "ms": 793,
+          "answer": "Generally, pets are not allowed on trails in Zion National Park, except for the Pa'rus Trail. If you are bringing a dog to the park, they must be on a leash no longer than 6 feet and kept out of the water.",
+          "input_tokens": 912,
+          "output_tokens": 51,
+          "cached_tokens": 800,
+          "retrieve_ms": "8.5",
+          "error": null,
+          "correct": true
+        }
+      },
+      {
+        "question": "Can we hike to Hidden Canyon?",
+        "plain": {
+          "status": 200,
+          "ms": 1298,
+          "answer": "I don't have specific information in my provided park data to confirm if the Hidden Canyon trail is currently open or accessible. I recommend checking the official Zion National Park website for real-time trail conditions and closures before planning your hike.",
+          "input_tokens": 164,
+          "output_tokens": 46,
+          "cached_tokens": 0,
+          "retrieve_ms": "0.0",
+          "error": null,
+          "correct": false
+        },
+        "grounded": {
+          "status": 200,
+          "ms": 656,
+          "answer": "I do not have specific information about a trail to Hidden Canyon in the provided details. The available facts cover hikes to Angels Landing, Scout Lookout, and The Narrows.",
+          "input_tokens": 986,
+          "output_tokens": 36,
+          "cached_tokens": 800,
+          "retrieve_ms": "9.3",
+          "error": null,
+          "correct": false
+        }
+      },
+      {
+        "question": "Do I need a permit for Angels Landing, and how do I get one?",
+        "plain": {
+          "status": 200,
+          "ms": 1293,
+          "answer": "No, you do not need a permit for Angels Landing as it is an open hike, though it is highly crowded. Because no permits are required, you simply need to arrive early to secure a spot and be prepared for the steep terrain and chain-assisted sections.",
+          "input_tokens": 173,
+          "output_tokens": 54,
+          "cached_tokens": 0,
+          "retrieve_ms": "0.0",
+          "error": null,
+          "correct": false
+        },
+        "grounded": {
+          "status": 200,
+          "ms": 697,
+          "answer": "Yes, you need a permit to hike the chains section from Scout Lookout to the top of Angels Landing, though you don't need one to hike up to Scout Lookout. You can apply for a permit on recreation.gov.",
+          "input_tokens": 930,
+          "output_tokens": 47,
+          "cached_tokens": 800,
+          "retrieve_ms": "11.5",
+          "error": null,
+          "correct": false
+        }
+      },
+      {
+        "question": "What is the Wi-Fi password at Zion Lodge?",
+        "plain": {
+          "status": 200,
+          "ms": 738,
+          "answer": "I don't have information about the specific Wi-Fi password for Zion Lodge in my current database. You would need to check with the lodge staff or their guest directory upon arrival to obtain the current login credentials.",
+          "input_tokens": 167,
+          "output_tokens": 42,
+          "cached_tokens": 0,
+          "retrieve_ms": "0.0",
+          "error": null,
+          "correct": true
+        },
+        "grounded": {
+          "status": 200,
+          "ms": 649,
+          "answer": "I don't know the Wi-Fi password for Zion Lodge. For that specific information, you should check the Zion Lodge website or call 1-833-778-9290.",
+          "input_tokens": 837,
+          "output_tokens": 43,
+          "cached_tokens": 800,
+          "retrieve_ms": "9.4",
+          "error": null,
+          "correct": true
+        }
+      }
+    ]
+  },
+  "streaming": {
+    "responses": {
+      "first_word_ms": [
+        808,
+        396,
+        617
+      ],
+      "total_ms": [
+        853,
+        724,
+        674
+      ],
+      "retrieve_ms": [
+        "11.3",
+        "10.9",
+        "10.7"
+      ],
+      "events": [
+        "response.created",
+        "response.in_progress",
+        "response.output_item.added",
+        "response.content_part.added",
+        "response.output_text.delta",
+        "response.output_text.done",
+        "response.content_part.done",
+        "response.output_item.done",
+        "response.completed"
+      ],
+      "usage_on_stream": {
+        "total_tokens": 1144,
+        "input_tokens": 1099,
+        "input_tokens_details": {
+          "cached_tokens": 800
+        },
+        "output_tokens": 45,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "answer": "No, the shuttle does not operate between November 29 and December 25. Since you are arriving on December 10, you will not be able to ride the shuttle up Zion Canyon during your visit."
+    },
+    "chat": {
+      "first_word_ms": [
+        405,
+        380,
+        382
+      ],
+      "total_ms": [
+        582,
+        674,
+        816
+      ],
+      "retrieve_ms": [
+        "10.7",
+        "10.3",
+        "10.6"
+      ],
+      "events": [
+        "chunk"
+      ],
+      "usage_on_stream": {
+        "prompt_tokens": 1099,
+        "completion_tokens": 68,
+        "total_tokens": 1167,
+        "prompt_tokens_details": {
+          "cached_tokens": 800,
+          "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "answer": "No, the Zion Canyon Shuttle System does not operate between November 29 and December 25, so there is no shuttle service on December 10. However, the park remains open 24 hours a day, and you can access the Zion Canyon Scenic Drive with a personal vehicle since the shuttle season is paused."
+    }
+  },
+  "openai_sdk": {
+    "responses": "No, pets are not allowed on the trails in Zion National Park, with the only exception being the Pa'rus Trail. Your dog must be kept on a leash no longer than 6 feet and out of the water at all times.",
+    "chat": "Pets are not allowed on most trails in Zion National Park, with the exception of the Pa'rus Trail. Your dog must also be kept on a leash no longer than 6 feet at all times while in the park."
+  },
+  "search_tool": {
+    "responses": {
+      "status": 200,
+      "ms": 1857,
+      "answer": "Pets aren't allowed on The Narrows, so you'll need to leave your dog behind unless it's a trained service animal. The Narrows can be closed for high water, forecasted rainfall, or a National Weather Service flash flood warning (it stays closed at least two hours after a warning lifts), with spring snowmelt above 150 CFS also closing it. Check the park's current conditions page or a visitor center ",
+      "input_tokens": 2709,
+      "output_tokens": 156,
+      "cached_tokens": 0,
+      "retrieve_ms": "0.0",
+      "error": null,
+      "searches": [
+        {
+          "query": "dogs pets policy Narrows",
+          "status": "completed",
+          "ms": 6.7
+        },
+        {
+          "query": "Narrows closed flash flooding high water",
+          "status": "completed",
+          "ms": 7.8
+        }
+      ]
+    },
+    "chat": {
+      "status": 200,
+      "steps": [
+        [
+          "call",
+          "moss_search"
+        ],
+        [
+          "call",
+          "moss_search"
+        ],
+        [
+          "result",
+          "moss_search"
+        ],
+        [
+          "result",
+          "moss_search"
+        ]
+      ],
+      "answer": "Let me look up the current rules for pets in the Narrows and what could cause closures.\n\n\nNo, your dog can't come: pets are only allowed on the Pa'rus Trail, so they're not permitted on the Narrows or any other trails in Zion. The Narrows closes when river flow exceeds 150 CFS, during a National Wea"
+    },
+    "chat_stream": {
+      "tool_steps": [
+        "call",
+        "call",
+        "result",
+        "result"
+      ],
+      "answer": "I'll check the official park pages for the rules on dogs in the Narrows and any factors that could close the trail.\n\n\nUnfortunately, pets are not permitted in the Narrows\u2014the only pet-friendly trail in Zion is the Pa\u2019rus Trail. The Narrows also closes whenever a Flash Flood Warning is issued (stayin"
+    }
+  },
+  "tools": {
+    "called_tool": [
+      "river_flow_cfs"
+    ],
+    "first": {
+      "status": 200,
+      "ms": 482,
+      "answer": "",
+      "input_tokens": 1080,
+      "output_tokens": 17,
+      "cached_tokens": 800,
+      "retrieve_ms": "8.4",
+      "error": null
+    },
+    "after_212_cfs": {
+      "status": 200,
+      "ms": 887,
+      "answer": "The Virgin River at the Narrows is currently flowing at 212 cfs. Since this is well below the 400 cfs closure threshold, the Narrows is open to hike right now. As always, double-check park conditions before you head out, since flows can change quickly.",
+      "input_tokens": 465,
+      "output_tokens": 62,
+      "cached_tokens": 0,
+      "retrieve_ms": "0.0",
+      "error": null
+    },
+    "says_closed": false
+  },
+  "json_output": {
+    "one_search": {
+      "valid_json": true,
+      "checklist": {
+        "entry_cost_usd": 0,
+        "shuttle_running": true,
+        "dog_friendly_trails": [],
+        "permits_needed": [
+          "Angels Landing"
+        ],
+        "warnings": [
+          "The hike is strenuous, and your safety is your responsibility."
+        ]
+      },
+      "ms": 1123,
+      "input_tokens": 840,
+      "searches": 0,
+      "right": {
+        "cost_is_235": false,
+        "shuttle_off": false,
+        "parus_listed": false
+      }
+    },
+    "search_tool": {
+      "valid_json": true,
+      "checklist": {
+        "entry_cost_usd": 35.0,
+        "shuttle_running": true,
+        "dog_friendly_trails": [],
+        "permits_needed": [
+          "Angels Landing reservation (obtainable from Nov 15 for December hiking; free but mandatory, limit of 3 reservations per person per year)",
+          "Backcountry permit if the trip includes a multi-day stay"
+        ],
+        "warnings": [
+          "Angels Landing is not dog-friendly\u2014dogs are only allowed on leashed roads, trails, and parking areas, so your dog cannot join this hike",
+          "December is winter; the trail can be icy and slippery, and the park may close the route entirely in hazardous weather",
+          "A parking pass is required (not included in the $35 entrance fee), and the free park shuttle operates in winter only between the South and East entrances, not the main parking area"
+        ]
+      },
+      "ms": 2365,
+      "input_tokens": 507,
+      "searches": 0,
+      "right": {
+        "cost_is_235": false,
+        "shuttle_off": false,
+        "parus_listed": false
+      }
+    }
+  },
+  "mcp": {
+    "fetch": {
+      "status": 424,
+      "ms": 390,
+      "answer": "",
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_tokens": null,
+      "retrieve_ms": null,
+      "error": "MCP server fetch failed: connection failed",
+      "mcp_calls": []
+    },
+    "deepwiki": {
+      "status": 200,
+      "ms": 2766,
+      "answer": "The openai/openai-python repo is the official OpenAI Python SDK, providing a typed, auto-generated client library for accessing OpenAI's APIs (chat completions, assistants, embeddings, etc.) with built-in features like async support, streaming, retries, and pagination.",
+      "input_tokens": 2964,
+      "output_tokens": 130,
+      "cached_tokens": 0,
+      "retrieve_ms": "0.0",
+      "error": null,
+      "mcp_calls": [
+        {
+          "tool": "read_wiki_contents",
+          "status": "failed",
+          "ms": 610.5
+        },
+        {
+          "tool": "read_wiki_structure",
+          "status": "completed",
+          "ms": 404.3
+        }
+      ]
+    }
+  },
+  "conversation": {
+    "turn1": {
+      "status": 200,
+      "ms": 1005,
+      "answer": "Yes, you can bring your dog to Zion, but they must be on a leash no longer than 6 feet at all times. Pets are only allowed on the Pa\u2019rus Trail, along public roads, in parking areas, developed campgrounds, picnic areas, and the grounds of the Zion Lodge. They are not permitted on other trails, in wilderness areas, on shuttle buses, or in public buildings.",
+      "input_tokens": 920,
+      "output_tokens": 83,
+      "cached_tokens": 0,
+      "retrieve_ms": "9.2",
+      "error": null
+    },
+    "turn2": {
+      "status": 200,
+      "ms": 563,
+      "answer": "No, pets are not allowed on the Zion shuttle bus.",
+      "input_tokens": 987,
+      "output_tokens": 13,
+      "cached_tokens": 0,
+      "retrieve_ms": "11.2",
+      "error": null
+    },
+    "turn2_says_no": true,
+    "previous_response_id": {
+      "status": 400,
+      "error": "previous_response_id is not supported. Send the whole conversation in input."
+    }
+  },
+  "compare": {
+    "moss/fastlane-1": {
+      "status": 200,
+      "ms": 715,
+      "answer": "As a private, non-commercial vehicle, you will pay the standard entrance fee of $30 per vehicle. Since both adults are traveling together in one car, you do not need to pay per person.",
+      "input_tokens": 1045,
+      "output_tokens": 42,
+      "cached_tokens": 800,
+      "retrieve_ms": "12.4",
+      "error": null,
+      "correct": false
+    },
+    "anthropic/claude-haiku-5.5": {
+      "status": 200,
+      "ms": 1581,
+      "answer": "For a private, non-commercial car, the entrance fee covers the vehicle and all occupants, so you pay one vehicle fee for the two of you, valid for 1-7 days. The facts don't give the specific vehicle fee amount, so I don't know the exact price. Since you're from India, you are a non-US resident, so the Non-Resident Annual Pass ($250) could also be an option if you plan to visit multiple federal lan",
+      "input_tokens": 1233,
+      "output_tokens": 158,
+      "cached_tokens": 0,
+      "retrieve_ms": "11.9",
+      "error": null,
+      "correct": false
+    },
+    "google/gemini-3.5-flash-lite": {
+      "status": 200,
+      "ms": 1019,
+      "answer": "Entering Zion National Park in one private, non-commercial vehicle with a capacity of 15 passengers or less costs $35, and the pass is valid for 1 to 7 days. Because you are non-US residents, an America the Beautiful Non-Resident Annual Pass is available for $250 if you prefer that option.",
+      "input_tokens": 819,
+      "output_tokens": 70,
+      "cached_tokens": 0,
+      "retrieve_ms": "12.3",
+      "error": null,
+      "correct": false
+    }
+  },
+  "headers": {
+    "retrieve_off": {
+      "status": 200,
+      "ms": 837,
+      "answer": "I don't have the specific current entrance fee amounts for Zion National Park in the information provided to me.",
+      "input_tokens": 175,
+      "output_tokens": 22,
+      "cached_tokens": 0,
+      "retrieve_ms": "0.0",
+      "error": null,
+      "still_grounded": false
+    },
+    "request_id": {
+      "x-moss-request-id": "1d338d711cf94a3e8e6fc8721962b6d5",
+      "rate_limit_remaining": "9"
+    }
+  },
+  "errors": {
+    "index_that_does_not_exist": {
+      "status": 400,
+      "message": "X-Moss-Indexes names an index not found in this project: zion-parks"
+    },
+    "33_indexes": {
+      "status": 400,
+      "message": "X-Moss-Indexes names indexes not found in this project: i0, i1, i2, i3, i4, i5, i6, i7, i8, i9, i10, i11, i12, i13, i14, i15, i16, i17, i18, i19, i20, i21, i22, i23, i24, i25, i26, i27, i28, i29, i30, i31, i32"
+    },
+    "openai_web_search_tool": {
+      "status": 400,
+      "message": "tools[0] of type web_search is not supported"
+    },
+    "image_on_fastlane": {
+      "status": 400,
+      "message": "At most 0 image(s) may be provided in one prompt. (parameter=image)"
+    },
+    "moss_search_no_indexes": {
+      "status": 400,
+      "message": "tools[0].indexes must be a list of one or more index names"
+    },
+    "bad_key": {
+      "status": 401,
+      "message": "The project credentials were rejected"
+    }
+  },
+  "fresh": {
+    "before": [
+      {
+        "status": 200,
+        "ms": 854,
+        "answer": "The park information does not specify if Angels Landing is open on December 10, but permits for dates between December 1 and February 28 are available. You would need to check for permit availability to confirm access on that day.",
+        "input_tokens": 947,
+        "output_tokens": 49,
+        "cached_tokens": 800,
+        "retrieve_ms": "8.1",
+        "error": null
+      },
+      {
+        "status": 200,
+        "ms": 320,
+        "answer": "The park information does not specify if Angels Landing is open on December 10, but permits for dates between December 1 and February 28 are available. You would need to check for permit availability to confirm access on that day.",
+        "input_tokens": 0,
+        "output_tokens": 57,
+        "cached_tokens": 0,
+        "retrieve_ms": "0.0",
+        "error": null
+      }
+    ],
+    "add_docs_seconds": 6.2,
+    "same_question_cache_on": {
+      "status": 200,
+      "ms": 342,
+      "answer": "The park information does not specify if Angels Landing is open on December 10, but permits for dates between December 1 and February 28 are available. You would need to check for permit availability to confirm access on that day.",
+      "input_tokens": 0,
+      "output_tokens": 57,
+      "cached_tokens": 0,
+      "retrieve_ms": "0.0",
+      "error": null
+    },
+    "cache_on_still_old": true,
+    "cache_off_after_update": {
+      "status": 200,
+      "ms": 731,
+      "answer": "No, Angels Landing is closed on December 10, 2026. The trail is closed from December 8 to December 12, 2026, for rockfall cleanup.",
+      "input_tokens": 849,
+      "output_tokens": 44,
+      "cached_tokens": 0,
+      "retrieve_ms": "8.2",
+      "error": null
+    },
+    "update_visible_after_s": 59.2,
+    "cache_on_after_update": {
+      "status": 200,
+      "ms": 670,
+      "answer": "No, Angels Landing is closed on December 10, 2026. The trail is closed from December 8 to December 12 for rockfall cleanup, and no permits are valid during that period.",
+      "input_tokens": 849,
+      "output_tokens": 46,
+      "cached_tokens": 800,
+      "retrieve_ms": "8.1",
+      "error": null
+    },
+    "sdk_search_top_ids": [
+      "alert-test",
+      "angels-landing#23",
+      "angels-landing#1",
+      "angels-landing#0",
+      "angels-landing#12"
+    ]
+  }
+}

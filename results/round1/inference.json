@@ -1,0 +1,172 @@
+{
+  "models": {
+    "status": 200,
+    "count": 19,
+    "ms": 293,
+    "fields_per_model": [
+      "created",
+      "id",
+      "object",
+      "owned_by"
+    ],
+    "ids": [
+      "moss/fastlane-1",
+      "openai/gpt-6-luna",
+      "openai/gpt-6.1-terra",
+      "openai/gpt-6.1-sol",
+      "openai/gpt-6-astra",
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-sonnet-5.5",
+      "anthropic/claude-opus-5.5",
+      "anthropic/claude-fable-5.1",
+      "google/gemini-3.8-flash",
+      "google/gemini-3.5-flash-lite",
+      "google/gemini-4-argon",
+      "z-ai/glm-5.3",
+      "moonshotai/kimi-k3",
+      "deepseek/deepseek-v4.1-flash",
+      "qwen/qwen3.8-flash",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "z-ai/glm-5.3-flash",
+      "minimax/minimax-m3.1-flash"
+    ]
+  },
+  "latency": {
+    "runs": 5,
+    "total_ms_p50": 384,
+    "total_ms_max": 1397,
+    "ttft_ms_p50": 378,
+    "stream_total_ms_p50": 587
+  },
+  "hidden_prompt": {
+    "input_tokens_default": 88,
+    "input_tokens_system_prompt_off": 88
+  },
+  "cache": {
+    "first_ms": 378,
+    "second_ms": 317,
+    "second_usage": {
+      "total_tokens": 1,
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "second_moss_headers": {
+      "x-moss-box": "gh014",
+      "x-moss-request-id": "0f3ddd7ffc6848369fff5dc62cceaead",
+      "x-moss-retrieve-ms": "0.0"
+    }
+  },
+  "cost_visible": {
+    "usage_fields": [
+      "input_tokens",
+      "input_tokens_details",
+      "output_tokens",
+      "output_tokens_details",
+      "total_tokens"
+    ],
+    "response_headers": [
+      "Alt-Svc",
+      "Connection",
+      "Content-Length",
+      "content-type",
+      "date",
+      "server",
+      "vary",
+      "via",
+      "x-envoy-upstream-service-time",
+      "x-moss-box",
+      "x-moss-request-id",
+      "x-moss-retrieve-ms",
+      "x-ratelimit-limit-requests",
+      "x-ratelimit-limit-tokens",
+      "x-ratelimit-remaining-requests",
+      "x-ratelimit-remaining-tokens",
+      "x-ratelimit-reset-requests",
+      "x-ratelimit-reset-tokens"
+    ]
+  },
+  "structured_output": {
+    "status": 200,
+    "reply": "{\n  \"city\": \"Paris\"\n}"
+  },
+  "tool_call": {
+    "status": 200,
+    "function_calls": [
+      {
+        "id": "fc_166f4f84a36142fbaab0ee8a15bac34b_0",
+        "type": "function_call",
+        "status": "completed",
+        "call_id": "chatcmpl-tool-89ca47469f2439a9",
+        "name": "get_weather",
+        "arguments": "{\"city\": \"Paris\"}"
+      }
+    ]
+  },
+  "openai_sdk": {
+    "responses": "ok",
+    "chat_completions": "ok"
+  },
+  "errors": {
+    "bad_key": {
+      "status": 200,
+      "code": null,
+      "message": ""
+    },
+    "missing_colon": {
+      "status": 200,
+      "code": null,
+      "message": ""
+    },
+    "unknown_param": {
+      "status": 400,
+      "code": "unsupported_parameter",
+      "message": "banana is not supported"
+    },
+    "bad_model": {
+      "status": 400,
+      "code": "model_not_found",
+      "message": "Unknown model moss/does-not-exist. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provid"
+    },
+    "empty_input": {
+      "status": 200,
+      "code": null,
+      "message": ""
+    },
+    "max_tokens_1": {
+      "status": 200,
+      "code": null,
+      "message": ""
+    }
+  },
+  "compare_models": {
+    "moss/fastlane-1": {
+      "status": 200,
+      "ms": 622,
+      "in": 97,
+      "out": 37
+    },
+    "google/gemini-3.8-flash": {
+      "status": 200,
+      "ms": 3543,
+      "in": 30,
+      "out": 57
+    },
+    "anthropic/claude-haiku-5.5": {
+      "status": 200,
+      "ms": 1049,
+      "in": 39,
+      "out": 60
+    }
+  },
+  "auth_followup": {
+    "bad_key_/responses": 401,
+    "wrong_project_/responses": 401,
+    "no_auth_/models": 200
+  }
+}

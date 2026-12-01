@@ -1,0 +1,18 @@
+Reservation status: Not booked
+
+Requested stay: Watchman Campground, Zion National Park
+Arrival: December 12, 2026
+Departure: December 13, 2026 (one night)
+
+Official listing: https://www.recreation.gov/camping/campgrounds/232445
+
+What I confirmed on Recreation.gov:
+- The campground is open year-round.
+- Reservations are available six months in advance.
+- A reservation may be changed or cancelled before scheduled arrival. Cancellation refunds exclude a $10 cancellation fee, reservation fees if paid, and prior change fees.
+- For individual campsites, late cancellation begins at midnight one calendar day before check-in; the first night's recreation-use fee is also deducted from any refund.
+
+Why no reservation was made:
+The booking flow needs trip details not provided here: party size, camping equipment and dimensions, vehicle details, accessibility needs, and account/payment access. Without them I could not responsibly select a compatible site or verify a total charge. I did not submit or pay for a reservation. Availability for the requested dates, site compatibility, and total price remain unconfirmed.
+
+No confirmation or receipt was generated or downloaded.

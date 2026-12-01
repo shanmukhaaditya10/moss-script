@@ -1,0 +1,250 @@
+{
+  "free": {
+    "unknown_field": {
+      "status": 400,
+      "message": "Unknown field banana"
+    },
+    "env_desktop": {
+      "status": 400,
+      "message": "environment must be {\"type\": \"browser\"}; v0 runs browser tasks only"
+    },
+    "bad_model": {
+      "status": 400,
+      "message": "model must be a Moss tier or a Moss catalog model that tasks serve: moss-advanced, moss-balanced, moss-balanced-handoff, moss-fast, moss-fas"
+    },
+    "fastlane_as_task_model": {
+      "status": 202,
+      "message": ""
+    },
+    "runtime_too_low": {
+      "status": 400,
+      "message": "limits.max_runtime_seconds must be a number from 60 to 7200"
+    },
+    "start_url_ftp": {
+      "status": 400,
+      "message": "environment.start_url must be an http or https URL, or a host such as example.com"
+    },
+    "schema_not_object": {
+      "status": 400,
+      "message": "output_schema must describe one JSON object: its \"type\" must be \"object\". For a list, put it in a property, such as {\"type\": \"object\", \"prop"
+    },
+    "unknown_task": {
+      "status": 404
+    }
+  },
+  "alerts": {
+    "id": "task_0205243483ee482893f54a7f751f4681",
+    "status": "completed",
+    "error": null,
+    "seconds": 41,
+    "answer": "{\"alerts\":[{\"title\":\"Watchman Trail closed\",\"summary\":\"The Watchman Trail is closed pending repairs.\"},{\"title\":\"Road to Lava Point and West Rim Trailhead closed\",\"summary\":\"This regular seasonal closure will remain until snow melts, and Lava Point Overlook is also closed.\"},{\"title\":\"Toxic cyanobacteria in rivers, streams, and pools\",\"summary\":\"Do not submerge your head in or drink water from streams in Zion National Park.\"},{\"title\":\"Large vehicle restrictions on Zion-Mt. Carmel Highway\",\"summary\":\"Vehicles exceeding the length, width, height, or weight limits cannot travel between Canyon Junction and the park\u2019s East Entrance.\"},{\"title\":\"Please park legally and responsibly\",\"summary\":\"When Zion\u2019s limited parking fills, visitors should park in Springdale and use designated spaces, since improperly parked vehicles may be cited and towed.\"},{\"title\":\"Angels Landing Pilot Permit Program\",\"summary\":\"All hikers need a permit to hike Angels Landing.\"}]}",
+    "output": {
+      "alerts": [
+        {
+          "title": "Watchman Trail closed",
+          "summary": "The Watchman Trail is closed pending repairs."
+        },
+        {
+          "title": "Road to Lava Point and West Rim Trailhead closed",
+          "summary": "This regular seasonal closure will remain until snow melts, and Lava Point Overlook is also closed."
+        },
+        {
+          "title": "Toxic cyanobacteria in rivers, streams, and pools",
+          "summary": "Do not submerge your head in or drink water from streams in Zion National Park."
+        },
+        {
+          "title": "Large vehicle restrictions on Zion-Mt. Carmel Highway",
+          "summary": "Vehicles exceeding the length, width, height, or weight limits cannot travel between Canyon Junction and the park\u2019s East Entrance."
+        },
+        {
+          "title": "Please park legally and responsibly",
+          "summary": "When Zion\u2019s limited parking fills, visitors should park in Springdale and use designated spaces, since improperly parked vehicles may be cited and towed."
+        },
+        {
+          "title": "Angels Landing Pilot Permit Program",
+          "summary": "All hikers need a permit to hike Angels Landing."
+        }
+      ]
+    },
+    "verification": {
+      "method": "output_schema",
+      "passed": true
+    },
+    "metadata": {
+      "app": "zion-trip-helper"
+    },
+    "steps": 5,
+    "cost_usd": 0.009002,
+    "files": [
+      "screenshots/agent/ses_dd3ddb004ffejKrAo4mHMBi73f-1796036801776-000.png",
+      "screenshots/runner/00001-step-6.png",
+      "screenshots/runner/00002-step-8.png"
+    ]
+  },
+  "shuttle": {
+    "id": "task_41f12373abc743abb6c559d2efadd0c1",
+    "status": "completed",
+    "error": null,
+    "seconds": 34,
+    "answer": "{\"running\":false,\"resumes_on\":\"2026-12-26\",\"source_url\":\"https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm\"}",
+    "output": {
+      "running": false,
+      "resumes_on": "2026-12-26",
+      "source_url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm"
+    },
+    "verification": {
+      "method": "output_schema",
+      "passed": true
+    },
+    "metadata": {
+      "app": "zion-trip-helper"
+    },
+    "steps": 3,
+    "cost_usd": 0.008623,
+    "files": [
+      "screenshots/runner/00001-step-2.png",
+      "screenshots/runner/00002-step-3.png"
+    ]
+  },
+  "shuttle_open_model": {
+    "id": "task_1f09ee325d364b66ba40c9f7b1402c04",
+    "status": "completed",
+    "error": null,
+    "seconds": 23,
+    "answer": "{\"running\": false, \"resumes_on\": \"2026-12-26\", \"source_url\": \"https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm\"}",
+    "output": {
+      "running": false,
+      "resumes_on": "2026-12-26",
+      "source_url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm"
+    },
+    "verification": {
+      "method": "output_schema",
+      "passed": true
+    },
+    "metadata": {
+      "app": "zion-trip-helper"
+    },
+    "steps": 7,
+    "cost_usd": 0.012004,
+    "files": [
+      "screenshots/agent/ses_dd3dc6dc7ffeNRvGaElQzPnYd3-1796036866548-000.png",
+      "screenshots/runner/00001-step-4.png",
+      "screenshots/runner/00002-step-6.png",
+      "screenshots/runner/00003-step-8.png",
+      "screenshots/runner/00004-step-10.png",
+      "screenshots/runner/00005-step-12.png"
+    ]
+  },
+  "brief_file": {
+    "id": "task_80f04f05562c4f188700992018a13fe3",
+    "status": "completed",
+    "error": null,
+    "seconds": 41,
+    "answer": "Saved the brief to `outputs/zion-brief.md`. It calculates **$235** assuming both adults are non-U.S. residents and summarizes where the dog may go, the restrictions, and the official sources.",
+    "output": null,
+    "verification": {
+      "method": "agent_reported",
+      "passed": null
+    },
+    "metadata": {
+      "app": "zion-trip-helper"
+    },
+    "steps": 8,
+    "cost_usd": 0.010682,
+    "files": [
+      "outputs/zion-brief.md",
+      "screenshots/runner/00001-step-2.png",
+      "screenshots/runner/00002-step-3.png",
+      "screenshots/runner/00003-step-5.png",
+      "screenshots/runner/00004-step-6.png",
+      "screenshots/runner/00005-step-8.png",
+      "screenshots/runner/00006-step-10.png"
+    ]
+  },
+  "login_wall": {
+    "id": "task_4fe7fdb9a4f747f28a026d633ac60f4f",
+    "status": "completed",
+    "error": null,
+    "seconds": 108,
+    "answer": "No reservation was made. The booking flow requires trip and payment details that weren\u2019t provided: party size, camping equipment and dimensions, vehicle details, accessibility needs, and account/payment access. I couldn\u2019t confirm availability, site compatibility, or the total charge without those details.\n\nRecreation.gov\u2019s [Watchman Campground listing](https://www.recreation.gov/camping/campgrounds/232445) says the campground is open year-round and reservations are available six months ahead. Its cancellation policy includes a $10 cancellation fee; for individual sites, late cancellation begins at midnight one calendar day before check-in, with the first night\u2019s recreation-use fee also deducted from any refund.\n\nI saved the status and policy details to `outputs/booking-status.txt`. No confirmation or receipt was generated or downloaded.",
+    "output": null,
+    "verification": {
+      "method": "agent_reported",
+      "passed": null
+    },
+    "metadata": {
+      "app": "zion-trip-helper"
+    },
+    "steps": 16,
+    "cost_usd": 0.016801,
+    "files": [
+      "outputs/booking-status.txt",
+      "screenshots/agent/ses_dd3db3ebfffeOYOAXr3XSmwNvr-1796036968783-000.png",
+      "screenshots/agent/ses_dd3db3ebfffeOYOAXr3XSmwNvr-1796036990110-000.png",
+      "screenshots/runner/00001-step-6.png",
+      "screenshots/runner/00002-step-8.png",
+      "screenshots/runner/00003-step-10.png",
+      "screenshots/runner/00004-step-12.png",
+      "screenshots/runner/00005-step-13.png",
+      "screenshots/runner/00006-step-16.png",
+      "screenshots/runner/00007-step-18.png",
+      "screenshots/runner/00008-step-20.png",
+      "screenshots/runner/00009-step-22.png",
+      "screenshots/runner/00010-step-24.png",
+      "screenshots/runner/00011-step-26.png",
+      "screenshots/runner/00012-step-28.png"
+    ]
+  },
+  "lifecycle": {
+    "retry_same_body": {
+      "status": 202,
+      "same_task": true,
+      "replayed": "true"
+    },
+    "retry_other_body": {
+      "status": 422
+    },
+    "list_tasks": {
+      "status": 200,
+      "shows_new_task": true,
+      "fields": [
+        "data",
+        "first_id",
+        "has_more",
+        "last_id",
+        "object",
+        "total"
+      ]
+    },
+    "files_before_end": {
+      "status": 409
+    },
+    "cancel": {
+      "status": 200,
+      "cancel_requested": true
+    },
+    "final": {
+      "id": "task_3bf4947e0eef4efca319702190ffe951",
+      "status": "cancelled",
+      "error": null,
+      "seconds": null,
+      "answer": null,
+      "output": null,
+      "verification": null,
+      "metadata": {
+        "app": "zion-trip-helper"
+      },
+      "steps": 1,
+      "cost_usd": 0.006184
+    }
+  },
+  "feed": {
+    "alerts_added": 6,
+    "question": "We're visiting this week. Are there any closures or warnings we should know about?",
+    "answer": "The East Rim Trail is currently partially closed due to a large rockfall, which means Hidden Canyon is closed and Observation Point can only be reached by hiking from the east. Additionally, The Narrows may be closed due to high water or flash flood warnings, so you should check the current conditions page or a visitor center before heading out."
+  },
+  "feed_specific_questions": {
+    "Can we hike the Watchman Trail this week?": "No ... closed pending repairs (from the live alert)",
+    "Can we drive up to Lava Point this week?": "No ... road closed until snow melts (from the live alert)"
+  }
+}
